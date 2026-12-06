@@ -15,3 +15,16 @@ button:focus-visible, input:focus-visible { outline:2px solid var(--accent); out
 form { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; align-items:center; color:var(--muted); font-size:14px; }
 form input { width:58px; padding:7px; border-radius:8px; border:1px solid #2a3050; background:#12152a; color:var(--text); }
 .error { color:var(--danger); min-height:1.2em; margin:10px 0 0; }
+
+/* Theme: playful pastel */
+:root { --bg:#ffe6dc; --card:#fffaf6; --text:#3a2a28; --muted:#946f68; --accent:#ff6b57; --danger:#c62828; }
+body[data-mode=shortBreak], body[data-mode=longBreak] { --accent:#2aa88a; --bg:#dff5ec; }
+body { font-family:ui-rounded,'Nunito','Trebuchet MS',system-ui,sans-serif; background:var(--bg); transition:background .4s; }
+.card { border-radius:36px; box-shadow:0 18px 0 rgba(58,42,40,.08), 0 30px 60px rgba(255,107,87,.25); }
+h1 { font-size:30px; font-weight:800; }
+.ring { background:conic-gradient(var(--accent) calc(var(--p) * 1%), #f3ddd3 0); }
+.inner { background:var(--card); }
+#time { font-size:60px; font-weight:800; }
+button { background:var(--accent); color:#fff; border-radius:999px; padding:13px 28px; font-weight:800; }
+button.ghost { background:#fff; color:var(--muted); border:2px solid #f0d5ca; } button.ghost:hover { color:var(--text); }
+form input { background:#fff; border:2px solid #f0d5ca; color:var(--text); border-radius:12px; }

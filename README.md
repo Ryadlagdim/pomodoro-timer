@@ -1,5 +1,7 @@
 # Pomodoro Timer
 
+**Live demo:** [https://ryadlagdim.github.io/pomodoro-timer/](https://ryadlagdim.github.io/pomodoro-timer/)
+
 A focus timer that follows the Pomodoro technique: work sessions, short breaks and a long break after every fourth session. The timer logic is a pure state machine with an injectable clock, so it is fully unit tested.
 
 ## Screenshots
