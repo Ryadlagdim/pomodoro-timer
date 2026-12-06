@@ -28,3 +28,8 @@ h1 { font-size:30px; font-weight:800; }
 button { background:var(--accent); color:#fff; border-radius:999px; padding:13px 28px; font-weight:800; }
 button.ghost { background:#fff; color:var(--muted); border:2px solid #f0d5ca; } button.ghost:hover { color:var(--text); }
 form input { background:#fff; border:2px solid #f0d5ca; color:var(--text); border-radius:12px; }
+
+/* Responsive */
+button { min-height:44px; }
+input { min-height:40px; font-size:16px; }
+@media (max-width:380px) { .card, main { padding:16px; } }
